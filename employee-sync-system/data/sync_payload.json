@@ -1,0 +1,41 @@
+{
+  "source_system": "hr_system",
+  "target_system": "payroll_system",
+  "sync_timestamp": "2025-08-02T21:23:50.326859",
+  "total_changes": 1,
+  "changes": [
+    {
+      "log_id": 12,
+      "employee_id": "EMP020",
+      "change_type": "INSERT",
+      "old_values": {},
+      "new_values": {
+        "employee_id": "EMP020",
+        "first_name": "Teena  ",
+        "last_name": "Singh",
+        "email": "teena.singh@company.com",
+        "department": "Marketing",
+        "position": "Digital Marketing Specialist",
+        "salary": 82000,
+        "status": "active"
+      },
+      "change_timestamp": "2025-08-03 04:23:15",
+      "current_employee_data": {
+        "first_name": "Teena  ",
+        "last_name": "Singh",
+        "email": "teena.singh@company.com",
+        "department": "Marketing",
+        "position": "Digital Marketing Specialist",
+        "salary": 82000,
+        "status": "active"
+      }
+    }
+  ],
+  "metadata": {
+    "generated_by": "HR Change Detection System",
+    "sync_id": "SYNC_20250802_212350",
+    "status": "processed",
+    "processed_timestamp": "2025-08-02T21:23:56.570655",
+    "processed_by": "Payroll System Agent"
+  }
+}
